@@ -49,7 +49,7 @@ after the summary line is required.
 
 ### Summary line
 
-Write the summary in the imperative, so that it completes the sentence "If applied, this commit will <summary line>" ("Fix bug", not "Fixed bug" or "Fixes bug"), without a trailing period, and aim for 50 characters. Code spans count toward the limit, so a summary with inline code sometimes cannot meet it; an occasional longer summary is acceptable then. Keep it to at most 72 characters (GitHub truncates longer titles in its commit lists). Don't drop backticks or blur a precise identifier into vague words just to save characters.
+Write the summary in the imperative, so that it completes the sentence "If applied, this commit will …" ("Fix bug", not "Fixed bug" or "Fixes bug"), without a trailing period, and aim for 50 characters. Code spans count toward the limit, so a summary with inline code sometimes cannot meet it; an occasional longer summary is acceptable then. Keep it to at most 72 characters (GitHub truncates longer titles in its commit lists). Don't drop backticks or blur a precise identifier into vague words just to save characters.
 
 ### Body
 
